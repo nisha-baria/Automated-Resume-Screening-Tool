@@ -1,0 +1,4 @@
+Name: Rohan Mehta
+Skills: Python, Excel, Power BI, SQL, Data Visualization, Basic Statistics.
+Experience: Fresher with strong knowledge of data analysis. Completed projects in Excel and SQL. Knowledge of Python for data manipulation.
+Education: B.Sc in Statistics.

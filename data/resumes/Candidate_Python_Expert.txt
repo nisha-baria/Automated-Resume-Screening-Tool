@@ -1,0 +1,4 @@
+Name: Aarav Patel
+Skills: Python, Pandas, NumPy, Scikit-learn, SQL, Machine Learning, Git.
+Experience: 2 years as a Python Developer. Worked on data cleaning, model building, and database management.
+Education: B.Tech in Computer Engineering.

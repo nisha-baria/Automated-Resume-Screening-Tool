@@ -1,0 +1,4 @@
+Name: Priya Sharma
+Skills: Java, Spring Boot, Hibernate, MySQL, HTML, CSS, JavaScript.
+Experience: 1 year experience in building web applications using Java. Familiar with REST APIs and frontend technologies.
+Education: B.E. in Information Technology.
